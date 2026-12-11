@@ -1,7 +1,7 @@
 # Common Traits of Successful Games
 ### 인기 있는 게임은 정말 공통적인 특성을 가지고 있는가?
 
-[Streamlit 분석 앱](https://common-traits-of-successful-games.streamlit.app/) | [분류 모델](https://common-traits-of-successful-games.streamlit.app/%EB%B6%84%EB%A5%98) | [GitHub](https://github.com/dotty708/common-traits-of-successful-games)| [보고서]| (https://www.miricanvas.com/login?redirect=%2Fv2%2Fko%2Fdesign2%2F6b6a1093-11c8-4e40-a2bf-8923bf692730%3Flocation%3Ddesign%26type%3Dcopy_link%26access%3Dlink%26permission%3Dviewer)
+[Streamlit 분석 앱](https://common-traits-of-successful-games.streamlit.app/) | [분류 모델](https://common-traits-of-successful-games.streamlit.app/%EB%B6%84%EB%A5%98) | [GitHub](https://github.com/dotty708/common-traits-of-successful-games)| [보고서](https://www.miricanvas.com/login?redirect=%2Fv2%2Fko%2Fdesign2%2F6b6a1093-11c8-4e40-a2bf-8923bf692730%3Flocation%3Ddesign%26type%3Dcopy_link%26access%3Dlink%26permission%3Dviewer)
 
 ## 1. 팀원
 
